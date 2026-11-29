@@ -52,7 +52,7 @@ class CarAdmin(admin.ModelAdmin):
 
 ## OUTPUT
 
-ORM/output.png
+<img width="1913" height="655" alt="output" src="https://github.com/user-attachments/assets/cf99d5f6-e65c-442f-ba9c-72044f21c174" />
 
 
 ## RESULT
