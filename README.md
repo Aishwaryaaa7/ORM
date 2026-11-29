@@ -22,7 +22,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
-~~~
+```
 
 admin.py
 
@@ -46,7 +46,7 @@ class Car(models.Model):
 class CarAdmin(admin.ModelAdmin):
     list_display = ('brand', 'model_name', 'price', 'year', 'fuel_type', 'owner_email')
     
-~~~
+```
 
 
 
