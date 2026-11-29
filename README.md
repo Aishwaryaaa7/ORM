@@ -51,9 +51,7 @@ class CarAdmin(admin.ModelAdmin):
 
 ## OUTPUT
 
-
-ORM/Screenshot 2026-11-29 205542.png
-
+![output](output.png)
 
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
