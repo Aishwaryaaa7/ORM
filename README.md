@@ -45,13 +45,15 @@ class Car(models.Model):
 
 class CarAdmin(admin.ModelAdmin):
     list_display = ('brand', 'model_name', 'price', 'year', 'fuel_type', 'owner_email')
+    
 ~~~
 
 
 
 ## OUTPUT
 
-![output](output.png)
+ORM/output.png
+
 
 ## RESULT
 Thus the program for creating E-commerce website database using ORM hass been executed successfully
