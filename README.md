@@ -1,11 +1,9 @@
 # Ex02 Django ORM Web Application
-## Date: 
+## Date: 29.11.26
+## REGNO:26015234
 
 ## AIM
 To develop a Django Application to store and retrieve data from a E-Commerce Website Database for Amazon or Flipkart using Object Relational Mapping(ORM).
-
-
-## ENTITY RELATIONSHIP DIAGRAM
 
 
 
@@ -24,12 +22,37 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+```
+
+admin.py
+
+from django.contrib import admin
+from .models import Car, CarAdmin
+admin.site.register(Car, CarAdmin)
+
+models.py 
+
+from django.db import models
+from django.contrib import admin
+
+class Car(models.Model):
+    brand = models.CharField(max_length=50, help_text="Car brand name")
+    model_name = models.CharField(max_length=100)
+    price = models.IntegerField()
+    year = models.IntegerField()
+    fuel_type = models.CharField(max_length=20)
+    owner_email = models.EmailField()
+
+class CarAdmin(admin.ModelAdmin):
+    list_display = ('brand', 'model_name', 'price', 'year', 'fuel_type', 'owner_email')
+~~~
 
 
 
 ## OUTPUT
 
-Include the screenshot of your admin page.
+
+ORM/Screenshot 2026-11-29 205542.png
 
 
 ## RESULT
